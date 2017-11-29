@@ -1,5 +1,5 @@
 ## Para aprender cosas ##
-*[Blender 3D: Noob to Pro][286] 
+* [Blender 3D: Noob to Pro][286] 
 * [School of Game Design, Wikiversity][352] 
 * [Introduction to Mobile Game Development][350]
 
